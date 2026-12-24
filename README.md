@@ -31,3 +31,4 @@ could not be shown in the pull request itself.
 | ProteoWizard/pwiz | [#4823](https://github.com/ProteoWizard/pwiz/pull/4823) Osprey protein-group q-values calibrated against entrapment | [pwiz/4823-protein-fdr](pwiz/4823-protein-fdr) |
 | ProteoWizard/pwiz | [#4849](https://github.com/ProteoWizard/pwiz/pull/4849) AlphaPeptDeep library building with CarafeSharp in process, GPU download | [pwiz/4849-alphapeptdeep](pwiz/4849-alphapeptdeep) |
 | ProteoWizard/pwiz | [#5078](https://github.com/ProteoWizard/pwiz/pull/5078) SkylineCore.dll split so SkylineCmd runs on Linux: architecture diagrams | [pwiz/5078-skylinecore-split](pwiz/5078-skylinecore-split) |
+| ProteoWizard/pwiz | [#5189](https://github.com/ProteoWizard/pwiz/pull/5189) Search tool extraction settings in .blib files: schema, JSON and Full-Scan tab | [pwiz/5189-blib-extraction-parameters](pwiz/5189-blib-extraction-parameters) |
