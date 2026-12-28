@@ -33,3 +33,4 @@ could not be shown in the pull request itself.
 | ProteoWizard/pwiz | [#5078](https://github.com/ProteoWizard/pwiz/pull/5078) SkylineCore.dll split so SkylineCmd runs on Linux: architecture diagrams | [pwiz/5078-skylinecore-split](pwiz/5078-skylinecore-split) |
 | ProteoWizard/pwiz | [#5189](https://github.com/ProteoWizard/pwiz/pull/5189) Search tool extraction settings in .blib files: schema, JSON and Full-Scan tab | [pwiz/5189-blib-extraction-parameters](pwiz/5189-blib-extraction-parameters) |
 | nickshulman/pwiz | Draft: 21 CFR Part 11 support for the audit log | [pwiz/cfr21-part11-audit-log](pwiz/cfr21-part11-audit-log) |
+| nickshulman/targetedms | Draft: 21 CFR Part 11 support for the Skyline audit log | [targetedms/cfr21-part11-audit-log](targetedms/cfr21-part11-audit-log) |
